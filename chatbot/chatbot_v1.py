@@ -11,18 +11,10 @@ for files in os.listdir('H:/Advanced Projects/chatbot-python\chatbot/chatterbot-
 
 while True:
     message = input('You: ')
-
-
-    
     if message.strip() !=  'Bye':
-        
         reply = bot.get_response(message)
-        
         print('ChatBot: ', reply)
 
-
-        
     if message.strip() == 'Bye':
-
         print('ChatBot: ', 'Alrighty then, till next time.')
         break
